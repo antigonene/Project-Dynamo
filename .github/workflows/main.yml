@@ -1,0 +1,27 @@
+Category Data Science and Machine Learning
+
+Sub category Data Cleaning Feature Engineering and Model Validation
+
+Why this task is difficult
+
+The task is based on a real machine learning problem where the data is not already clean or ready to use The dataset contains missing values duplicate records inconsistent categories and an imbalanced target which means the agent has to make good decisions before training any model
+
+This is the kind of work a data scientist or machine learning engineer would normally do in industry Companies depend on these models to support business decisions so a model that looks accurate because of poor preprocessing or data leakage can create real problems
+
+The hardest part is that there is no single correct approach Different preprocessing methods and models can all work but only if they are applied correctly It is easy to make mistakes such as cleaning the data in the wrong order using the wrong evaluation metric or accidentally leaking information from the test data into training
+
+Intended solution
+
+The solution should start with understanding the dataset and identifying the quality issues After that the data should be split into training and testing before any preprocessing is done A preprocessing pipeline should then be created to handle missing values categorical variables and feature transformations The next step is to train and compare classification models using cross validation before selecting the best one and generating predictions
+
+An experienced data scientist should be able to complete the task in about two to four hours
+
+Verification
+
+The submission will include a trained model prediction file and evaluation report The verifier will check that the required files were created and that they follow the expected format It will then evaluate the predictions using a hidden test dataset
+
+The task does not require one specific algorithm Any solution is acceptable if it produces reproducible results and reaches the required performance threshold on the hidden evaluation data Hardcoded outputs or solutions that rely on data leakage will fail the checks
+
+Why this category fits
+
+This task fits under Data Science and Machine Learning because the main objective is to create a complete machine learning workflow from raw data It focuses on cleaning data engineering features training and validating models and producing reliable predictions using standard machine learning practices
